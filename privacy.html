@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Couples App</title>
+  <style>
+    :root { --bg: #fff; --text: #1a1a1a; --muted: #666; --accent: #FF6B6B; --border: #e5e5e5; --code-bg: #f5f5f5; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #1a1a1a; --text: #e5e5e5; --muted: #999; --border: #333; --code-bg: #2a2a2a; } }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); line-height: 1.8; min-height: 100vh; }
+    header { padding: 1.5rem; text-align: center; border-bottom: 1px solid var(--border); }
+    header a { color: var(--accent); text-decoration: none; font-size: 0.9rem; }
+    main { max-width: 750px; margin: 0 auto; padding: 2rem 1.5rem; }
+    h1 { font-size: 1.75rem; margin-bottom: 0.5rem; color: var(--accent); }
+    .last-updated { color: var(--muted); font-size: 0.85rem; margin-bottom: 2rem; }
+    h2 { font-size: 1.15rem; margin-top: 2rem; margin-bottom: 0.75rem; border-bottom: 1px solid var(--border); padding-bottom: 0.3rem; }
+    h3 { font-size: 1.05rem; margin-top: 1.5rem; margin-bottom: 0.5rem; color: var(--accent); }
+    p, ul { margin-bottom: 1rem; }
+    ul { padding-left: 1.5rem; }
+    li { margin-bottom: 0.4rem; }
+    .lang-switch { text-align: right; margin-bottom: 1rem; }
+    .lang-switch a { color: var(--accent); text-decoration: none; font-size: 0.9rem; margin-left: 0.75rem; }
+    .lang-switch a.active { font-weight: 700; text-decoration: underline; }
+    .da, .en { display: none; }
+    .da.active, .en.active { display: block; }
+    footer { text-align: center; padding: 2rem 1.5rem; color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--border); margin-top: 2rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="/">&larr; Back to Couples App</a>
+  </header>
+  <main>
+    <h1>Privacy Policy / Privatlivspolitik</h1>
+    <p class="last-updated">Last updated: June 2025 / Sidst opdateret: Juni 2025</p>
+
+    <div class="lang-switch">
+      <a href="#" class="active" onclick="switchLang('en'); return false">English</a>
+      <a href="#" onclick="switchLang('da'); return false">Dansk</a>
+    </div>
+
+    <!-- ENGLISH -->
+    <div class="en active">
+      <h2>1. Introduction</h2>
+      <p>Couples App ("we", "our", "the App") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application.</p>
+      <p>By using the App, you agree to the collection and use of information in accordance with this policy.</p>
+
+      <h2>2. Information We Collect</h2>
+
+      <h3>2.1 Account Information</h3>
+      <p>When you create an account, we collect:</p>
+      <ul>
+        <li><strong>Email address</strong> — used for authentication and account identification</li>
+        <li><strong>Password</strong> — stored as a hashed value by Supabase Auth; we never see your plain-text password</li>
+        <li><strong>User ID</strong> — a unique identifier assigned by our authentication system</li>
+      </ul>
+
+      <h3>2.2 Partner Data</h3>
+      <p>The App's core feature is connecting you with a partner. We collect and store:</p>
+      <ul>
+        <li>Your partner's <strong>email address</strong> (provided by you when sending an invitation)</li>
+        <li><strong>Pairing status</strong> (pending, accepted, rejected) between you and your partner</li>
+        <li><strong>Partner relationship metadata</strong> (who invited whom, timestamps)</li>
+      </ul>
+      <p>Partner data is shared between the two connected users — both can see that they are paired together.</p>
+
+      <h3>2.3 User-Generated Content</h3>
+      <p>We store content you create within the App:</p>
+      <ul>
+        <li><strong>Challenges</strong> — titles, descriptions, point rewards, and status (pending/accepted/completed/rejected) for challenges you create or receive from your partner</li>
+        <li><strong>Memories</strong> — titles, descriptions, and optional images you upload as shared memories with your partner</li>
+        <li><strong>Points transactions</strong> — a history of points earned, including the reason and associated challenge</li>
+      </ul>
+      <p>Challenges and memories are visible to <strong>both partners</strong> in the pair. Points are visible only to the user who earned them.</p>
+
+      <h3>2.4 Device Permissions</h3>
+      <p>With your permission, the App may access:</p>
+      <ul>
+        <li><strong>Camera</strong> — for adding photos to your memories</li>
+        <li><strong>Photo Library</strong> — for selecting and saving photos in memories</li>
+      </ul>
+      <p>You can revoke these permissions at any time through your device settings.</p>
+
+      <h2>3. Token & Points System</h2>
+      <p>The App features a gamified points system:</p>
+      <ul>
+        <li>Partners create and complete <strong>challenges</strong> for each other</li>
+        <li>Completing a challenge awards <strong>points</strong> to the user who completed it</li>
+        <li>Points can be redeemed for <strong>rewards</strong> as agreed between partners (the App facilitates tracking; actual rewards are arranged privately between partners)</li>
+        <li>Point balances and transaction history are stored in our database</li>
+      </ul>
+      <p>No real currency or financial transactions are processed by the App. Points are a virtual in-app mechanism only.</p>
+
+      <h2>4. Third-Party Services</h2>
+      <p>We use the following third-party services to operate the App:</p>
+
+      <h3>4.1 Supabase (Backend &amp; Database)</h3>
+      <p>All app data is stored in <strong>Supabase</strong>, a backend-as-a-service platform. Supabase provides:</p>
+      <ul>
+        <li><strong>Authentication</strong> — email/password login, session management, and token refresh</li>
+        <li><strong>PostgreSQL Database</strong> — stores all user data (partner pairings, challenges, memories, points)</li>
+        <li><strong>Row-Level Security (RLS)</strong> — database policies ensure users can only access their own data or data shared with their partner</li>
+      </ul>
+      <p>Supabase's privacy policy: <a href="https://supabase.com/privacy" target="_blank" rel="noopener">https://supabase.com/privacy</a></p>
+
+      <h3>4.2 Expo (Application Framework)</h3>
+      <p>The App is built using <strong>Expo</strong>, a React Native framework. Expo provides build and deployment infrastructure. Expo may collect anonymous crash reports and usage statistics as part of their service.</p>
+      <p>Expo's privacy policy: <a href="https://expo.dev/privacy" target="_blank" rel="noopener">https://expo.dev/privacy</a></p>
+
+      <h3>4.3 AsyncStorage (Local Storage)</h3>
+      <p>We use <strong>AsyncStorage</strong> (on-device storage) to cache your authentication session token so you stay logged in between app sessions. This data never leaves your device except when sent to Supabase as part of authenticated API requests.</p>
+
+      <h2>5. How We Use Your Information</h2>
+      <p>We use the collected information to:</p>
+      <ul>
+        <li>Authenticate your identity and maintain your session</li>
+        <li>Connect you with your chosen partner</li>
+        <li>Enable challenge creation, completion, and point tracking between partners</li>
+        <li>Store and display shared memories</li>
+        <li>Provide customer support</li>
+      </ul>
+
+      <h2>6. Data Sharing &amp; Disclosure</h2>
+      <p>We do <strong>not</strong> sell, trade, or rent your personal information to third parties.</p>
+      <p>Data sharing within the App is limited to:</p>
+      <ul>
+        <li><strong>Your partner</strong> — challenges you create, memories you share, and your pairing status are visible to your connected partner</li>
+        <li><strong>Service providers</strong> — Supabase (database hosting) and Expo (build infrastructure) process data on our behalf as described in Section 4</li>
+        <li><strong>Legal obligations</strong> — we may disclose information if required by law or to protect our rights</li>
+      </ul>
+
+      <h2>7. Data Retention &amp; Deletion</h2>
+      <p>We retain your data for as long as your account is active. You can request deletion of your account and all associated data by contacting us at the support email below. Upon deletion:</p>
+      <ul>
+        <li>Your user account, partner pairings, challenges, memories, and points are permanently removed from our database</li>
+        <li>Data may persist in encrypted backups for up to 30 days before being fully purged</li>
+      </ul>
+
+      <h2>8. Security</h2>
+      <p>We implement appropriate technical and organizational measures to protect your data:</p>
+      <ul>
+        <li>All data transmission uses <strong>TLS/HTTPS</strong> encryption</li>
+        <li>Passwords are <strong>hashed</strong> (never stored in plain text)</li>
+        <li>Database access is governed by <strong>Row-Level Security (RLS)</strong> policies</li>
+        <li>Authentication tokens are refreshed automatically</li>
+      </ul>
+      <p>No method of transmission or storage is 100% secure. We strive to protect your data but cannot guarantee absolute security.</p>
+
+      <h2>9. Children's Privacy</h2>
+      <p>The App is not intended for use by anyone under the age of 18. We do not knowingly collect personal information from children.</p>
+
+      <h2>10. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. We will notify you of any changes by updating the "Last updated" date and, for significant changes, through the App.</p>
+
+      <h2>11. Contact</h2>
+      <p>For questions about this Privacy Policy or your data, please contact us:</p>
+      <ul>
+        <li><strong>Email:</strong> <a href="mailto:support@couples-app.dk">support@couples-app.dk</a></li>
+        <li><strong>Support page:</strong> <a href="/support">/support</a></li>
+      </ul>
+    </div>
+
+    <!-- DANSK -->
+    <div class="da">
+      <h2>1. Introduktion</h2>
+      <p>Couples App ("vi", "vores", "Appen") er forpligtet til at beskytte dit privatliv. Denne privatlivspolitik forklarer, hvordan vi indsamler, bruger, videregiver og beskytter dine oplysninger, når du bruger vores mobilapplikation.</p>
+      <p>Ved at bruge Appen accepterer du indsamling og brug af oplysninger i overensstemmelse med denne politik.</p>
+
+      <h2>2. Oplysninger Vi Indsamler</h2>
+
+      <h3>2.1 Kontoinformation</h3>
+      <p>Når du opretter en konto, indsamler vi:</p>
+      <ul>
+        <li><strong>E-mailadresse</strong> — bruges til godkendelse og kontoidentifikation</li>
+        <li><strong>Adgangskode</strong> — gemmes som en hashet værdi af Supabase Auth; vi ser aldrig din adgangskode i klartekst</li>
+        <li><strong>Bruger-ID</strong> — en unik identifikator tildelt af vores godkendelsessystem</li>
+      </ul>
+
+      <h3>2.2 Partnerdata</h3>>
+      <p>Appens kernefunktion er at forbinde dig med en partner. Vi indsamler og gemmer:</p>
+      <ul>
+        <li>Din partners <strong>e-mailadresse</strong> (angivet af dig, når du sender en invitation)</li>
+        <li><strong>Parringsstatus</strong> (afventer, accepteret, afvist) mellem dig og din partner</li>
+        <li><strong>Partnerforholdsmetadata</strong> (hvem inviterede hvem, tidsstempler)</li>
+      </ul>
+      <p>Partnerdata deles mellem de to forbundne brugere — begge kan se, at de er parret sammen.</p>
+
+      <h3>2.3 Brugergenereret Indhold</h3>
+      <p>Vi gemmer indhold, du opretter i Appen:</p>
+      <ul>
+        <li><strong>Udfordringer</strong> — titler, beskrivelser, pointbelønninger og status (afventer/accepteret/fuldført/afvist) for udfordringer, du opretter eller modtager fra din partner</li>
+        <li><strong>Minder</strong> — titler, beskrivelser og valgfrie billeder, du uploader som fælles minder med din partner</li>
+        <li><strong>Pointtransaktioner</strong> — en historik over optjente point, inklusive årsag og tilknyttet udfordring</li>
+      </ul>
+      <p>Udfordringer og minder er synlige for <strong>begge partnere</strong> i parret. Point er kun synlige for den bruger, der har optjent dem.</p>
+
+      <h3>2.4 Enhedstilladelser</h3>
+      <p>Med din tilladelse kan Appen få adgang til:</p>
+      <ul>
+        <li><strong>Kamera</strong> — til at tilføje fotos til dine minder</li>
+        <li><strong>Fotobibliotek</strong> — til at vælge og gemme fotos i minder</li>
+      </ul>
+      <p>Du kan til enhver tid tilbagekalde disse tilladelser via dine enhedsindstillinger.</p>
+
+      <h2>3. Token- &amp; Pointsystem</h2>
+      <p>Appen har et gamificeret pointsystem:</p>
+      <ul>
+        <li>Partnere opretter og fuldfører <strong>udfordringer</strong> for hinanden</li>
+        <li>Fuldførelse af en udfordring giver <strong>point</strong> til den bruger, der fuldførte den</li>
+        <li>Point kan indløses til <strong>belønninger</strong> efter aftale mellem partnere (Appen faciliterer sporing; faktiske belønninger arrangeres privat mellem partnere)</li>
+        <li>Pointsaldi og transaktionshistorik gemmes i vores database</li>
+      </ul>
+      <p>Ingen rigtig valuta eller finansielle transaktioner behandles af Appen. Point er udelukkende en virtuel mekanisme i appen.</p>
+
+      <h2>4. Tredjepartstjenester</h2>
+      <p>Vi bruger følgende tredjepartstjenester til at drive Appen:</p>
+
+      <h3>4.1 Supabase (Backend &amp; Database)</h3>
+      <p>Alle app-data gemmes i <strong>Supabase</strong>, en backend-as-a-service platform. Supabase leverer:</p>
+      <ul>
+        <li><strong>Godkendelse</strong> — e-mail/adgangskode-login, sessionshåndtering og token-opdatering</li>
+        <li><strong>PostgreSQL Database</strong> — gemmer alle brugerdata (partnerparringer, udfordringer, minder, point)</li>
+        <li><strong>Row-Level Security (RLS)</strong> — databasepolitikker sikrer, at brugere kun kan tilgå deres egne data eller data delt med deres partner</li>
+      </ul>
+      <p>Supabases privatlivspolitik: <a href="https://supabase.com/privacy" target="_blank" rel="noopener">https://supabase.com/privacy</a></p>
+
+      <h3>4.2 Expo (Applikationsframework)</h3>
+      <p>Appen er bygget med <strong>Expo</strong>, et React Native-framework. Expo leverer build- og deploymentsinfrastruktur. Expo kan indsamle anonyme crashrapporter og brugsstatistik som en del af deres service.</p>
+      <p>Expos privatlivspolitik: <a href="https://expo.dev/privacy" target="_blank" rel="noopener">https://expo.dev/privacy</a></p>
+
+      <h3>4.3 AsyncStorage (Lokal Lagring)</h3>
+      <p>Vi bruger <strong>AsyncStorage</strong> (lagring på enheden) til at cache dit godkendelses-session-token, så du forbliver logget ind mellem appsessioner. Disse data forlader aldrig din enhed, undtagen når de sendes til Supabase som en del af godkendte API-anmodninger.</p>
+
+      <h2>5. Hvordan Vi Bruger Dine Oplysninger</h2>
+      <p>Vi bruger de indsamlede oplysninger til at:</p>
+      <ul>
+        <li>Godkende din identitet og vedligeholde din session</li>
+        <li>Forbinde dig med din valgte partner</li>
+        <li>Muliggøre oprettelse, fuldførelse og pointsporing af udfordringer mellem partnere</li>
+        <li>Gemme og vise fælles minder</li>
+        <li>Yde kundesupport</li>
+      </ul>
+
+      <h2>6. Datadeling &amp; Videregivelse</h2>
+      <p>Vi <strong>sælger, handler eller udlejer ikke</strong> dine personlige oplysninger til tredjeparter.</p>
+      <p>Datadeling i Appen er begrænset til:</p>
+      <ul>
+        <li><strong>Din partner</strong> — udfordringer du opretter, minder du deler, og din parringsstatus er synlige for din forbundne partner</li>
+        <li><strong>Serviceudbydere</strong> — Supabase (databasehosting) og Expo (build-infrastruktur) behandler data på vores vegne som beskrevet i Afsnit 4</li>
+        <li><strong>Juridiske forpligtelser</strong> — vi kan videregive oplysninger, hvis det kræves ved lov eller for at beskytte vores rettigheder</li>
+      </ul>
+
+      <h2>7. Dataopbevaring &amp; Sletning</h2>
+      <p>Vi opbevarer dine data, så længe din konto er aktiv. Du kan anmode om sletning af din konto og alle tilknyttede data ved at kontakte os via support-e-mailen nedenfor. Ved sletning:</p>
+      <ul>
+        <li>Din brugerkonto, partnerparringer, udfordringer, minder og point fjernes permanent fra vores database</li>
+        <li>Data kan forblive i krypterede backups i op til 30 dage, før de bliver fuldstændigt slettet</li>
+      </ul>
+
+      <h2>8. Sikkerhed</h2>
+      <p>Vi implementerer passende tekniske og organisatoriske foranstaltninger for at beskytte dine data:</p>
+      <ul>
+        <li>Al datatransmission bruger <strong>TLS/HTTPS</strong>-kryptering</li>
+        <li>Adgangskoder er <strong>hashede</strong> (gemmes aldrig i klartekst)</li>
+        <li>Databaseadgang er styret af <strong>Row-Level Security (RLS)</strong>-politikker</li>
+        <li>Godkendelsestokens opdateres automatisk</li>
+      </ul>
+      <p>Ingen transmissions- eller lagringsmetode er 100% sikker. Vi bestræber os på at beskytte dine data, men kan ikke garantere absolut sikkerhed.</p>
+
+      <h2>9. Børns Privatliv</h2>
+      <p>Appen er ikke beregnet til brug af personer under 18 år. Vi indsamler ikke bevidst personlige oplysninger fra børn.</p>
+
+      <h2>10. Ændringer til Denne Politik</h2>
+      <p>Vi kan opdatere denne privatlivspolitik fra tid til anden. Vi giver dig besked om ændringer ved at opdatere "Sidst opdateret"-datoen og, for væsentlige ændringer, gennem Appen.</p>
+
+      <h2>11. Kontakt</h2>
+      <p>For spørgsmål om denne privatlivspolitik eller dine data, kontakt os venligst:</p>
+      <ul>
+        <li><strong>E-mail:</strong> <a href="mailto:support@couples-app.dk">support@couples-app.dk</a></li>
+        <li><strong>Supportside:</strong> <a href="/support">/support</a></li>
+      </ul>
+    </div>
+  </main>
+  <footer>
+    &copy; 2025 Couples App. All rights reserved.
+  </footer>
+  <script>
+    function switchLang(lang) {
+      document.querySelectorAll('.da, .en').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.' + lang).forEach(el => el.classList.add('active'));
+      document.querySelectorAll('.lang-switch a').forEach(a => a.classList.remove('active'));
+      document.querySelectorAll('.lang-switch a').forEach(a => {
+        if (a.textContent.trim().toLowerCase() === (lang === 'en' ? 'english' : 'dansk')) a.classList.add('active');
+      });
+    }
+  </script>
+</body>
+</html>
